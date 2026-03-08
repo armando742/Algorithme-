@@ -1,0 +1,8 @@
+Algorithme lireNombre
+Variable
+ 	a: entier
+Début
+	écrire('Entrez un nombre: ')
+	lire(a)
+	écrire('a = ', a)
+Fin

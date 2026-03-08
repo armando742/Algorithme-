@@ -1,0 +1,10 @@
+Algorithme trouver l'aire du cercle'
+Variable
+	r,A reel
+Début
+	pi<-3,14
+	ecrire(entrez le rayon du cercle)
+	lire r
+	A<-pi*r*r
+	ecrire(la valeur de A)
+	fin 

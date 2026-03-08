@@ -1,0 +1,10 @@
+Algorithme *carre d'un nombre*'
+Variable
+	n, c entier
+Début
+   ecrire(entrez la valeur de n)
+   lire n
+   c<-n*n
+   ecrire(la valeur de c,)
+	
+Fin

@@ -1,0 +1,10 @@
+Algorithme* alphabet*
+Variable
+	c: caractère
+Début
+	c <- 'a'
+	tantque(c <= 'z') faire
+		ecrireln(c)
+		c <- c + 1
+	fintantque
+Fin

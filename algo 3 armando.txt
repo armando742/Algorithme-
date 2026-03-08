@@ -1,0 +1,11 @@
+Algorithme *moyenne de 3 nombre*
+a,b,c,M reel
+Début 
+ecrire(entrez les valeurs a, b,c)
+lire a
+lire b
+lire c
+M<-(a+b+c)/3
+ecrire(la valeur de M)
+	
+Fin

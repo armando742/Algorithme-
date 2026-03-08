@@ -1,0 +1,11 @@
+Algorithme *calcul d'aire d'une rectangle*
+ L,l,A: reel
+Début
+	écrire(entrez la longueur L)
+	lire(L)
+	ecrire(entrez la largeur l)
+	lire(l)
+	A<-L*l
+	eceire(la valeur de A)
+	
+Fin

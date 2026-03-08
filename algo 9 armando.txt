@@ -1,0 +1,17 @@
+Algorithme nom_jour
+Variable
+ 	jour: entier
+Début
+	écrire("Saisir le numéro de jour : ")
+	lire(jour)
+	selon jour
+		1: écrire('Lundi')
+		2: écrire('Mardi')
+		3: écrire('Mercredi')
+		4: écrire('Jeudi')
+		5: écrire('Vendredi')
+		6: écrire('Samedi')
+		7: écrire('Dimanche')
+		autre: écrire('Commande inconnue')
+	finselon
+Fin

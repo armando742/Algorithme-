@@ -1,0 +1,11 @@
+Algorithme *resolution d'une equation*'
+Variable a,b,e : reel
+
+Début
+	écrire('Entrez la valeur de a ')
+	lire(a)
+	écrire(Entrez la valeur de b)
+	lire(b)
+   e<-a+b
+   ecrire(la valeur de c')
+Fin
